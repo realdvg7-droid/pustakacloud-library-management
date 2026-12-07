@@ -1,0 +1,10 @@
+{
+  "name": "pustakacloud-backend",
+  "version": "1.0.0",
+  "description": "Backend REST API (HTTP + In-Memory JSON/Dictionary) untuk Sistem Manajemen Perpustakaan PustakaCloud",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
